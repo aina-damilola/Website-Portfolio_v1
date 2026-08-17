@@ -4,7 +4,7 @@
 
 export const ABOUT = {
   paragraphs: [
-    "Hi, I'm Dami Aina — a Computer Engineering student at the University of Toronto (BASc + PEY, minor in Artificial Intelligence), graduating in 2027.",
+    "Hi, I'm Dami Aina — a Computer Engineering student at the University of Toronto (BASc + PEY, minor in Artificial Intelligence).",
     "I work full-stack and on embedded systems. Lately that's meant IoT platforms, React / React Native apps, BLE firmware, and the CI/CD infrastructure that ships them — currently as a Software Engineering Intern at Deutsche Hydrapro and an engineering team lead at You're Next Career Network.",
     "Based in Toronto, ON. Hover any skill below for a quick note on how I use it.",
   ],
@@ -29,7 +29,7 @@ export const SKILLS = [
 export const EDUCATION = {
   school: 'University of Toronto, St. George',
   degree: 'BASc in Computer Engineering + PEY · Minor in Artificial Intelligence',
-  period: 'Expected Jun 2027',
+  period: '',
   courses: 'Operating Systems, Machine Learning, Computer Hardware, Deep Learning',
 }
 
